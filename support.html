@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1219">
+  <meta name="description" content="Technical support and troubleshooting for Alchemy for macOS.">
+  <title>Support | Alchemy</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Primary navigation">
+      <a class="brand" href="index.html">
+        <img src="assets/app-icon.png" width="34" height="34" alt="">
+        <span>Alchemy</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="shell page-main">
+    <section class="page-hero">
+      <p class="eyebrow">Technical support</p>
+      <h1>How can we help?</h1>
+      <p class="lede">Report a problem with your macOS version, Alchemy version, input format, and the steps needed to reproduce it.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/dessli/alchemy-image-support/issues/new">Open a Support Request</a>
+        <a class="button secondary" href="https://github.com/dessli/alchemy-image-support/issues">View Known Issues</a>
+      </div>
+    </section>
+
+    <article class="document">
+      <h2>Quick checks</h2>
+      <div class="support-grid">
+        <section>
+          <h3>Where are processed images saved?</h3>
+          <p>Alchemy creates an <strong>Alchemy Output</strong> folder near the selected source. Original files are not replaced.</p>
+        </section>
+        <section>
+          <h3>Why was only one frame converted?</h3>
+          <p>Animation and multi-page content are preserved only when the selected output format supports the same sequence behavior.</p>
+        </section>
+        <section>
+          <h3>How do I restore Alchemy Pro?</h3>
+          <p>Open <strong>Alchemy Settings</strong>, find the <strong>Alchemy Pro</strong> section, and choose <strong>Restore Purchases</strong>.</p>
+        </section>
+        <section>
+          <h3>How do I manage a subscription?</h3>
+          <p>Open <strong>System Settings</strong>, select your Apple Account, then choose <strong>Media &amp; Purchases</strong> and <strong>Subscriptions</strong>.</p>
+        </section>
+      </div>
+
+      <h2>Supported formats</h2>
+      <p>Alchemy exports JPEG, PNG, WebP, AVIF, HEIC, TIFF, and GIF. It also imports SVG and common camera RAW formats including DNG, CR2, CR3, NEF, ARW, RAF, RW2, ORF, PEF, and SRW.</p>
+
+      <h2>Before reporting a processing issue</h2>
+      <ol>
+        <li>Confirm that the file uses a supported extension.</li>
+        <li>Try the same image with resizing disabled and Keep Original selected.</li>
+        <li>Check that the destination folder is writable and has enough free space.</li>
+        <li>Include a non-sensitive sample file only if you have permission to share it.</li>
+      </ol>
+
+      <h2>System requirements</h2>
+      <p>Alchemy requires an Apple silicon Mac running macOS 26 or later.</p>
+
+      <section lang="zh-Hans" class="localized-help">
+        <h2>中文支持</h2>
+        <p>如需报告问题、咨询购买或提出功能建议，请创建支持请求，并附上 macOS 版本、Alchemy 版本、输入格式和问题复现步骤。请勿上传包含隐私信息或无权分享的图片。</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-row">
+      <span>Copyright 2026 DessLi. Alchemy for macOS.</span>
+      <div><a href="index.html">Overview</a><a href="privacy.html">Privacy</a></div>
+    </div>
+  </footer>
+</body>
+</html>
